@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bwai",
+  "version": "1.3.0",
+  "description": "Independent personal BWAI Spicy and Spicy 2 motion-prompt writing and evidence review skill. Prompt-only; no external tools or generation dependencies.",
+  "author": {
+    "name": "Krish",
+    "email": "eminem252life@gmail.com"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BWAI",
+        "shortDescription": "BWAI motion prompts",
+        "longDescription": "Write concise, natural-language image-to-video motion prompts with precise actor identification, anatomy, timing, continuity locks and lessons from real user tests.",
+        "developerName": "Krish",
+        "defaultPrompt": "Write a BWAI motion prompt for my reference image and requested action."
+      }
+    }
+  }
+}
