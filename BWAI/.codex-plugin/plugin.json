@@ -9,7 +9,7 @@
     "capabilities": []
   },
   "name": "bwai",
-  "version": "1.3.0",
+  "version": "1.4.2",
   "description": "Independent personal BWAI Spicy and Spicy 2 motion-prompt writing and evidence review skill. Prompt-only; no external tools or generation dependencies.",
   "author": {
     "name": "Krish",

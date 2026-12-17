@@ -1,12 +1,16 @@
-# BWAI — two independent prompt methods
+# BWAI — unified motion-prompt workflow
 
 This private package includes two distinct skill folders under one parent.
 
-- `skills/bwai/`: original Motion Prompt Director, unchanged; includes personal video evidence.
-- `skills/bwai-prompt-builder/`: independent source-based Prompt Builder, with source notes and pinned upstream archive link.
+- `skills/bwai/`: original Motion Prompt Director; includes personal video evidence.
+- `skills/bwai-prompt-builder/`: source-based Prompt Builder and default package router, with source notes and pinned upstream archive link.
 
-Default package workflow: use the same reference and action, return two separately labelled copy-ready English prompts. Do not merge or choose between them unless requested. Select a single method explicitly when preferred. No other toolkit, provider, MCP server or GitHub account is required to write a prompt. No personal media or credentials are bundled.
+Default package workflow (owner decision, 2026-12-15): read both methods, apply their complementary knowledge internally to the same reference and action, and deliver ONE copy-ready English motion prompt. Separate methods or independent A/B comparison remain available on explicit request only. Keep empirical logs and source-derived notes distinct. Compare original and enhanced prompt text, test the enhanced text unchanged, and audit the resulting clip before recording new evidence. No other toolkit, provider, MCP server or GitHub account is required to write a prompt. No personal media or credentials are bundled.
 
-The upstream repository is linked rather than redistributed; no explicit license was identified. Native host discovery and dual invocation require a new-chat verification. No paid model test has been conducted.
+The upstream repository is linked rather than redistributed; no explicit license was identified. Unified routing requires new-chat verification. No paid model test has been conducted for this change.
 
-Default model for experiments: BWAI Spicy. The Director automatically records user-submitted test-video findings in its model-specific references when editing access is available. Spicy 2 stays separate. The independent Prompt Builder and source notes remain unchanged.
+Default model for experiments: BWAI Spicy. The Director automatically records user-submitted test-video findings in its model-specific references when editing access is available. Spicy 2 stays separate. The Director and historical evidence files remain unchanged in this release.
+
+BW-T09 (2026-12-15): additional Spicy evidence is in `skills/bwai/references/BWAI-Spicy/BW-T09.md`; the unified router reads it alongside the unchanged historical experiment log. Natural follow-through and stationary-contact fidelity are assessed separately. No new generation test is implied by this evidence-only update.
+
+BW-T10 (2026-12-15): `skills/bwai/references/BWAI-Spicy/BW-T10.md` records partial contact improvement, insufficient primary movement, and the distinction between contact continuity and rigidity. The unified router reads both supplements; no causal or performance claim is established.

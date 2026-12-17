@@ -11,3 +11,14 @@ Date: 2026-12-11. Source: published private ChatGPT BWAI v1.3.0, Director v1.3.0
 - Repository and plugin must be updated and checked separately. No private media, new generation or credits used.
 
 Current release: https://chatgpt.com/plugins/plugins_6b17ae709c708191b0e761eca11013c3
+
+## 2026-12-17 — release 1.4.2
+
+Source: current private ChatGPT BWAI release 1.4.2 (`splugrel_6b214430b9c08191bbed582e4f3b5428`). Compared all 13 packaged UTF-8 files with GitHub main. 6 files differed and were synchronized; unchanged files and repository-only historical records were preserved. Active skills and manifests take precedence over archived master prompt. No local installations or model generations were performed.
+
+- updated: `BWAI/.codex-plugin/plugin.json`
+- updated: `BWAI/README.md`
+- updated: `BWAI/plugin.json`
+- added: `BWAI/skills/bwai/references/BWAI-Spicy/BW-T09.md`
+- added: `BWAI/skills/bwai/references/BWAI-Spicy/BW-T10.md`
+- updated: `BWAI/skills/bwai-prompt-builder/SKILL.md`
