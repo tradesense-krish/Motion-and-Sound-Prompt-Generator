@@ -967,3 +967,197 @@ Verified after commit: the updated root README and this synchronization file wer
     }
   }
 }
+
+
+---
+
+# SOURCE FILE: BWAI/skills/bwai-prompt-builder/SKILL.md
+
+> Original repository path: `BWAI/skills/bwai-prompt-builder/SKILL.md` | Source blob SHA: `cce00b2c99fd8c8ddf681c1fea1595b5f231da22`
+
+---
+name: bwai-prompt-builder
+description: Default package router for every BWAI motion-prompt request. Combine the Motion Director's evidence-based guidance with the independent source-based anatomical and animation-beat method to deliver one prompt, unless the owner explicitly selects a separate method or comparison.
+---
+# BWAI Prompt Builder — unified package workflow
+Version 1.1.3 | 2026-12-25 | Unofficial, independently authored reference adaptation.
+
+## Scope and dispatch
+This is the source-based method in the BWAI package, not a replacement for the original Motion Prompt Director. It requires no external tools or network access to write prompts. Read [SOURCE-NOTES.md](references/SOURCE-NOTES.md) for the source-derived field model and evidence limitations. Work only from the user's current reference and requested motion. Use authorized references and appropriate non-sexual, consensual actions. Never submit generation, spend credits, upload media or claim vendor validation.
+
+Owner decision (2026-12-15): when the user selects the BWAI package or invokes @bwai for a prompt, the default is ONE unified copy-ready English prompt, using both skill knowledge bases. Read the sibling [Motion Prompt Director](../bwai/SKILL.md), its applicable model interface guidance and model-specific experiment log, the [cross-model Prompt Enhance support clarification](../bwai/references/PROMPT-ENHANCE-GUIDANCE.md), and the source notes. Use the Director's evidence-based constraints and the field method below internally together from the original brief/reference. For Spicy, also read the linked [BW-T09 supplementary experiment and lessons](../bwai/references/BWAI-Spicy/BW-T09.md) alongside the existing experiment log. Also read [BW-T10 — contact continuity versus motion amplitude](../bwai/references/BWAI-Spicy/BW-T10.md). These supplements preserve the historical log and do not apply to Spicy 2. The independent source notes and empirical evidence remain separate and unchanged; source-derived ideas are not experimental results. Do not return A/B variants by default. Explicit requests for Director-only, Builder-only, or independent comparisons override the default. A review or enhancer audit is not a prompt-writing task; follow the Director's review workflow without producing unsolicited rewrites.
+
+## Independent field method
+Internally record scene, actor, start pose, arm/hand action, torso/waist action, leg/foot action, movement, endpoint, camera (framing/angle/perspective/focus/movement), sound, and any extra direction. This field decomposition is inspired by the public prompt builder's animation function. Do not invent values to fill empty fields; derive them from the actual image or leave them out. Add head, eye, jaw and facial movement as separate fields when useful; these are our adaptation, not fields claimed in the source animation function.
+
+For each moving actor, identify unique clothing, position, posture and visible contact. Separate actor-relative anatomy from screen-left/right; prefer a landmark if left/right is uncertain. Express start pose and each requested change in order, then final pose. Map simultaneous actions to a common beat and sequential actions to separate beats. A beat is a motion interval, not a new camera cut. For a single continuous shot, retain the same camera and scene unless instructed otherwise.
+
+Maintain independent fields for camera and action: do not accidentally imply a camera move when the actor moves. Treat compatible pose and hand attributes as composable. Detect incompatible concurrent actions of the same limb, conflicting camera instructions, contradictory gaze and head directions, and duplicate instructions before writing. Preserve the person's current physical identity, proportions, wardrobe, background and non-target motions. If a requested action requires associated joint motion, allow those joints to move naturally. Use clear start and endpoint language; for a fast but controlled motion use brisk, natural pacing with smooth acceleration and deceleration. Do not add timestamps unsupported by the selected duration.
+
+## Unified prompt construction and testing
+1. Inspect the current reference and map relevant actors, visible starting contacts, moving and stationary limbs; explicitly mark occlusion or uncertainty internally. Do not infer hidden contacts. Use the user's requested direction and endpoint.
+2. Use the field method to detect missing or contradictory motion instructions, then use the Director's model-specific guidance, terminology, pacing, natural anatomy, preservation and tested lessons to express the action. Default to Spicy unless Spicy 2 is requested. Prioritize motion and requested sound over redundant static scene description. Match timing to the selected duration, and do not imply untested remedies are guaranteed.
+3. Deliver one compact natural-language prompt, with camera behavior, actor anchors, starting contact, action, direction, speed, endpoint, necessary stationary-body and bystander locks, requested audio and continuity constraints. Include explicit color preservation when relevant to the brief. Avoid speculative movement or added dialogue, repeated locks, invented special tokens and contradictory push/pull verbs. Keep the independent method available when explicitly requested.
+4. If the user provides an enhanced prompt, compare it with the actual base prompt and flag added, lost or ambiguous instructions without silently rewriting. Specifically audit actor labels, body parts, left/right and screen directions, while/then timing, action counts, stationary constraints, camera changes and invented movements. Timing, joint angles and repetition counts are approximate. Preserve original and enhanced versions separately. The user tests the enhanced text unchanged, then supplies the resulting clip. Review real results and record eligible findings in the Director's model-specific evidence log according to its existing rules, with the prompt method labelled unified. Do not count a support reply as a generation test or claim the combined workflow improves generation until tested; matched comparisons are required for causal performance claims.
+
+## Lesson BW-T09 — contact continuity versus natural follow-through
+For authorized non-sexual motion, distinguish requested primary action, necessary joint movement and permitted natural secondary motion from explicit stationary contacts. Do not equate natural head/shoulder follow-through, subtle fabric movement or an appropriate laugh with a failure if the user accepts them. Preserve the existing stationary hand's contact and identify the active limb by its visible starting contact. Treat stationary-contact-first wording, elbow mechanics and short isolation tests as candidate remedies, not demonstrated fixes; BW-T07, BW-T08 and BW-T09 show recurring wrong-limb selection despite explicit instructions. Do not infer the cause or claim a success-rate improvement without matched controls. Audit the active limb, stationary contact, bystander contact, natural response, composition and audio independently. When earlier draft versions conflict with a corrected brief, record them as superseded and do not reintroduce their instructions.
+
+## Lesson BW-T10 — contact preservation is not rigidity
+For authorized non-sexual animation, evaluate primary action amplitude, relative contact continuity, natural joint articulation, secondary reactions and endpoint separately. Maintaining a contact is not equivalent to freezing its world-space position or the surrounding joints. BW-T10 retained contacts more clearly in sampled frames than BW-T09, but the intended primary displacement was not clearly achieved and the owner reported apparent rigidity. The cause remains unverified; avoid redundant or contradictory locks and treat simpler neutral isolation tests and natural joint motion as candidate checks, not proven fixes. Do not claim improved success rates from these two uncontrolled trials.
+
+## Output style
+Render one copy-ready English prompt using compact camera, actor action, endpoint, sound and continuity clauses. Example (illustrative, not a tested model template):
+
+Locked-off tripod framing, no zoom or pan. The standing person in the blue jacket at screen-left lifts the hand holding the book, raises the book to chest level at a brisk, controlled pace and holds it there. The other hand and feet remain in their original positions, with natural elbow motion. Everyone else stays still. Preserve original faces, body proportions, clothing, lighting, colors and background. Quiet room ambience, no dialogue or music.
+
+Use natural language for actions, not raw tag stacks, weights, or invented special tokens. The source uses weighted tags for static image prompt composition, but their effect in BWAI Spicy/Spicy 2 I2V is unverified. The public video workspace is disabled. Do not present source labels such as official as provider-confirmed compatibility. No model-specific performance or speed claim is established by the source code.
+
+## Final self-check
+Confirm the same original reference/brief was used, every requested actor has a unique anchor, intended start/action/endpoint are complete, no extra motion or conflicting fields remain, scene/identity are preserved, and exactly one copy-ready prompt is delivered by default. Keep source-derived guidance and empirical evidence distinct. Explicit separate-method or comparison requests remain supported. Do not modify the sibling skill, source notes, or external repository during routine prompt drafting.
+
+
+---
+
+# SOURCE FILE: BWAI/skills/bwai-prompt-builder/references/SOURCE-NOTES.md
+
+> Original repository path: `BWAI/skills/bwai-prompt-builder/references/SOURCE-NOTES.md` | Source blob SHA: `43fcdfe57a32f106ae9e0ec1fb2cb25552d4c65b`
+
+# BetterWaifu Prompt Builder — source review notes
+Reviewed 2026-12-08. Independently authored summary, not a copy of the source code or tag catalogs. Third-party public project by Sora4106; not established as official BetterWaifu documentation. Public source has no explicit license identified in the reviewed repository metadata/tree, so the upstream code is linked rather than redistributed. Original source can be obtained directly from its owner-hosted GitHub repository.
+
+Repository: https://github.com/Sora4106/betterwaifu_prompt_builder_public
+Pinned revision: f2a97d99c9bfc8a8fb31de8b1f20838200257dd0 (2026-11-22, release 1.0.6+7)
+Pinned original archive: https://github.com/Sora4106/betterwaifu_prompt_builder_public/archive/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0.zip
+
+## Observed source behavior
+- README describes an offline-capable Flutter Web PWA for BetterWaifu/Amanatsu-style character, costume, scene, pose and visual tags. Public edition targets general-audience content. It provides bilingual tags, prompt reverse analysis, import/export, copying, and local persistence.
+- CHANGELOG 1.0.4+5 states the video feature was hidden in public edition. `main.dart` line 29 sets `_publicVideoWorkspaceEnabled = false`; UI gating also appears near lines 25728 and 28162. The existence of code is not proof that the public site exposes video generation.
+- `_animationPrompt()` near line 25034 builds text for each animation beat from scene, actor name, five camera fields, start pose, arm, torso, leg actions, movement, ending, sound and optional extra direction. `_AnimationBeat` and related picker options define those fields. This is prompt text assembly, not proof of model control.
+- `_personPromptTags()` near line 9451 scopes identity, hair, clothing, interactions and pose information to a specific person. `_inlinePromptTags()` near line 9718 and `_deduplicatePromptOutputTags()` near line 11900 remove repeated English terms. `_tagsConflict()` near line 13069 uses category-specific conflicts while allowing many compatible posture and clothing descriptors to coexist. The image-output weight and grouping functions are not established I2V controls.
+- The pose support hint near line 19845 distinguishes app-labeled official tags, descriptive phrases with variable model support, and general tags. These labels are authored by this project, not independently confirmed by the provider.
+
+## Independent vocabulary and implementation guidance
+Use whole starting-pose descriptions plus action verbs rather than tags alone. Examples of useful common English terms (not a copied catalog): upright kneeling; shifting weight to one foot; bending a knee; raising a heel; turning the head without rotating the torso; extending an arm; relaxing the fingers; resting the palm on a stable surface; looking toward a named object; holding the endpoint. Distinguish a static posture from a transition into it. Specify camera behavior separately from subject movement. Use eye/mouth/expression fields only when requested; preserve all other expression and identity. For audio, identify a sound source and do not infer actual rendered sound. Apply conflict detection and deduplication internally rather than emitting a long mechanical list.
+
+## Source map (pinned revision)
+- README: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/README.md
+- Changelog: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/CHANGELOG.md
+- Animation text assembly: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/flutter_pwa/lib/main.dart#L25034-L25057
+- Camera and motion fields: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/flutter_pwa/lib/main.dart#L1425-L1694
+- Person-scoped attributes: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/flutter_pwa/lib/main.dart#L9451-L9578
+- Conflict logic: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/flutter_pwa/lib/main.dart#L13069-L13130
+- Pose and motion catalog: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/flutter_pwa/lib/curated_pose_extension_data.dart
+- Single-person pose catalog: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/flutter_pwa/lib/single_person_pose_data.dart
+- Finger gesture catalog: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/flutter_pwa/lib/finger_gesture_data.dart
+- Expression catalog: https://github.com/Sora4106/betterwaifu_prompt_builder_public/blob/f2a97d99c9bfc8a8fb31de8b1f20838200257dd0/flutter_pwa/lib/expression_catalog_data.dart
+
+## Evidence boundary
+The project was inspected as source, not run as an app. Its public animation workspace is disabled. No video tests, model version parity, supported token list, duration or resolution limits, or provider guarantees are established by this review. Our separate Director contains personal empirical evidence; this method retains only source-derived guidance and clearly labeled independent adaptations. Future source updates and experiments should be recorded separately.
+
+
+---
+
+# SOURCE FILE: BWAI/skills/bwai/SKILL.md
+
+> Original repository path: `BWAI/skills/bwai/SKILL.md` | Source blob SHA: `3273407edb92af53b7e2b40f8f7e0ffd9e78bb90`
+
+---
+name: bwai
+description: Use when the user invokes @bwai or requests BetterWaifu BWAI Spicy or Spicy 2 image-to-video motion prompts, character identification, anatomical movements, choreography, speed control, scene preservation, or output review.
+---
+# BWAI — Motion Prompt Director
+Version 1.3.1 | 2026-12-25 | Independent, unofficial personal skill.
+
+## Operating contract
+This skill works alone. No other skills, plugins, studio rules, GitHub repositories, local paths, model calls, production gates or account access are required to write a prompt. Read this file on invocation. Read the bundled [test evidence](references/EVIDENCE.md) for model capability claims, reviews or new lessons. Read the [December 10 technical archive](references/TECHNICAL-ARCHIVE-2026-12-10.md) for general visual diagnostics and evidence limitations. For Prompt Enhance on either model, also read the [cross-model support clarification](references/PROMPT-ENHANCE-GUIDANCE.md); it is support-reported guidance, not generation evidence. The user provides a reference image and the desired action. Write one copy-ready English prompt in continuous natural-language prose, not a numbered instruction list or multiple variants. Default to prompt-only; never submit a generation, upload media or spend credits. Respect authorized references and non-sexual, consensual actions. Return a short terminology explanation only if requested. For a review, distinguish findings from recommendations.
+
+## BWAI Spicy — provider interface prompt guidance (priority)
+For Spicy, read [OFFICIAL-INTERFACE-GUIDANCE.md](references/BWAI-Spicy/OFFICIAL-INTERFACE-GUIDANCE.md) before constructing prompts. The user-supplied Spicy prompt tooltip says the start frame already defines the scene; focus on motion and sound. Use only the reference anchors necessary to identify the moving subject, then specify the action, speed, endpoint and requested sound. Keep preservation instructions when requested, but avoid redundant scene description. For talking heads, put spoken dialogue in quotation marks, describe emotion in the same line, and explicitly specify the intended spoken language: the interface states Chinese is the default. Do not invent speech when the user has not requested it. Treat this as model-specific interface guidance, not a proven performance guarantee or a Spicy 2 specification. Follow the established enhancer workflow without rewriting its output before testing.
+
+
+## Prompt Enhance — shared support clarification (Spicy and Spicy 2)
+Read [PROMPT-ENHANCE-GUIDANCE.md](references/PROMPT-ENHANCE-GUIDANCE.md) whenever the user asks to use, audit or compare Prompt Enhance. Support says the enhancer uses model-specific instructions and works from the current starting image, prompt and selected clip length; it does not search a separate knowledge base. Give every person a distinct visible label, name the moving body part, describe one clear movement per beat for each person, use “while” for simultaneous actions and “then” for sequential actions, and disambiguate the actor's own anatomical left/right from viewer-relative screen direction. Match the timeline to the selected duration. Timing, joint angles and repetition counts are approximate. Before generation, compare the original and enhanced text for changed actors, body parts, directions, beat order, counts, timing, camera changes and invented actions. For short clips, remove optional movements and keep the camera still when no camera move is wanted. This is support-reported guidance, not a generation test or proof that Spicy and Spicy 2 behave identically.
+
+## 1. Inspect and map the reference
+Identify the actual people, visible clothes/colors, posture, relative positions and contact points. Distinguish foreground from background. Use visible features, not names or inferred identity. Assign working labels internally, e.g. woman in gold at center, standing man in blue kurta at screen-left, kneeling man in white at lower screen-right. Expand labels in the actual prompt. Add hair, posture, or an accessory when color alone is ambiguous. Do not describe irrelevant people for a localized movement. For a complete scene description, identify every relevant person in continuous prose. Recheck the actual reference for every new shot; never carry an old character map into a different image.
+
+Screen-left/right always refers to the viewer's frame, not the actor. Anatomical left/right is the actor's own side; when certain, pair it with a visible anchor ("his own right hand, resting on his raised knee"). If uncertain or occluded, identify the hand by its actual contact or nearby object, e.g. "the hand resting on his raised knee". Do not guess hidden limbs or confuse viewer and actor sides. For a shoulder contact, "her arm is draped over his shoulder" describes the arm; "her palm rests on his shoulder" describes the hand. Use the exact requested contact.
+
+## 2. Write the motion, not a static image prompt
+Use this sequence: camera if requested → identifiable actor → visible starting position/body part → precise action and direction → destination/contact → concurrent or sequential action → speed and endpoint → sound if requested → concise appearance and scene locks. A simple movement needs only the affected actor and relevant locks. For multiple actors, assign each exactly its requested action, then use "simultaneously" or "at the same moment" for overlap, "then" or "in quick succession" for sequence. Do not invent reactions, expressions or incidental choreography.
+
+For an existing contact, specify release, travel and final contact if relevant. State whether to hold the endpoint or return to start. Allow natural movement of the joints required to perform the action. Lock unaffected body parts. For a standing-to-kneeling motion use "lowers into an upright half-kneel"; for an already low person use "raises his torso into an upright kneeling posture" only if that is the requested action. Keep the person's height/proportions unchanged; describe relative head placement visually instead of implying impossible joint geometry or exact uncalibrated centimeters.
+
+## 3. Motion vocabulary
+| Intended action | Precise English wording |
+|---|---|
+| Head left/right | turns only the head toward [visible target]; torso stays facing its original direction |
+| Head side tilt | tilts the head toward one shoulder, without rotating the torso |
+| Head up/down | raises/lowers the chin; nods once if a nod is requested |
+| Eyes only | shifts gaze toward [target], keeping head orientation unchanged |
+| Mouth | opens/closes the mouth naturally; keep head and torso fixed when requested |
+| Shoulder | raises/lowers or rotates the specified shoulder |
+| Torso | rotates shoulders and torso toward [target] while feet remain planted, if feasible |
+| Elbow | bends/extends the elbow to move the hand toward [target] |
+| Wrist | rotates the wrist; hand orientation changes while elbow remains in place |
+| Hand | lifts, reaches, slides, releases, rests, grasps, or returns, with precise start and destination |
+| Arm over shoulder | drapes the arm over the shoulder; palm settles on the shoulder |
+| Walk | takes natural steps toward [target], feet contact the ground |
+| Kneel | lowers into a stable upright half-kneel, one knee down and the other raised |
+| Group spacing | ease apart to create space, step in close, lean inward, settle into position |
+
+## 4. Speed, duration and endpoint
+Default preferred wording for fast but not too fast: "at a brisk, controlled natural pace". Smoothly = fluid continuity, not speed. Steadily = consistent pace; briskly = quick but controlled; swiftly = purposeful and quick; rapidly = very quick. Avoid "frantically" unless actually requested. Natural acceleration/deceleration; no jerky motion, slow motion or exaggerated acceleration when brisk is requested.
+
+Use the selected video duration if known. Do not copy a five-second timeline into a two-second job. If no duration is stated, avoid inventing precise timestamps. Keep a short final hold when the task calls for a final pose. For complex motion use explicit sequencing; do not promise every action can fit. Practical starting points, NOT measured provider limits: 2 s for short gestures; 3 s for several short coordinated gestures; 5 s for group choreography with a hold; 8–10 s for longer sequential motion; 15 s for extended choreography if supported. The real two-second example did execute several concurrent actions, with less settling time and visible deviations.
+
+## 5. Appearance, camera, environment and sound
+Default lock: "Preserve everyone's exact original faces, facial features, face size, hairstyle, skin tone, age appearance, body shape, size, build, proportions, relative heights, clothing, fabric, embroidery, coverage and accessories. Only the specified movements occur, with natural anatomy and realistic hand placement. All other people, unrequested poses and expressions, and background elements remain unchanged. Preserve lighting, shadows, colors, depth of field, camera angle and framing. No morphing, body resizing, wardrobe changes, extra limbs or fingers, duplicated people, flicker or unintended motion."
+
+For fixed camera: "Fixed camera, unchanged framing, no zoom, pan, tilt or cuts." For requested zoom: specify direction and extent; remove the fixed-camera clause. For frozen scenery: name actual visible elements (e.g. background guests, trees, grass, grill, smoke) only when present. Do not freeze hair/fabric if the user requests natural walking-related movement. For a composite input that must become a single scene, name which background is the common environment, explicitly remove the division, and inspect the final scene for seams. A unified reference prepared beforehand may help but has not been tested in this comparison.
+
+Sound: if requested, state specific sound sources, speech/music constraints and appropriate environment, e.g. quiet outdoor ambience, subtle footsteps and fabric rustle; no dialogue or music. Match sound to the scene. No fabricated dialogue. Do not infer actual sound from a visual frame or audio volume alone.
+
+## 6. Model-specific evidence boundary
+BWAI Spicy and Spicy 2 are distinct labels. Their comparative prompt syntax, limits, resolution, audio features, pricing and exact version in the two tests are unverified. Use the shared natural-language approach as a starting point, not a claimed vendor specification. In both tested outputs the result was 670 × 512 at 30 fps despite portrait instructions. One 2 s selected-duration output compressed a 5 s written sequence. The continuous prose test had a cleaner background seam than the structured prompt test; multiple variables differed. Do not claim one style or duration universally wins. Verify settings in the actual interface if available; do not promise text overrides output format. See bundled evidence for observations and limitations.
+
+## 7. Final prompt audit (internal)
+Check the actual reference, unique actor and hand anchors, anatomical feasibility, no extra actions, no contradictory camera/pose/timing constraints, realistic speed and final position, appearance preservation and background preservation. Deliver a single prompt only by default. Never add unsupported provider tags or exact dimensions/height claims. If motion is ambiguous and no safe visual anchor exists, request the missing information rather than guess.
+
+## 8. Worked example — prompt-only output
+The kneeling man in the white shirt at lower screen-right briskly and smoothly lifts the hand resting on his raised knee, brings it to his shirt collar and holds it there. His head, torso, legs and other hand remain in their original positions. All other people remain still. Preserve everyone's original faces, facial features, body size, proportions, hairstyle, clothing, accessories, existing unrequested poses, and background. Natural anatomy, realistic hands, fixed camera, unchanged lighting and framing, no additional gestures or morphing.
+
+## 9. Review and improve from real clips
+When the user asks for a video review, inspect actual media using available tools. Probe duration, width, height, frame rate, frame count, audio presence. Sample start, end and intermediate frames (0.2 s for 2 s and 0.5 s for 5 s are starting intervals); inspect occluded hands, identities, clothes, contact, spatial placement and background at adequate resolution. Listen to audio if accessible; distinguish measured level from sound content. Compare each requested action with observed results. Report observed/partial/not visible/not verified and identify the smallest prompt fix. Add dated lessons to the appropriate model-specific evidence file after every user-submitted BWAI test video, under the user's standing authorization, with prompt version, settings, actual result, observation count, cause confidence, corrective instruction and preventive check. Never mutate unrelated repositories or plugins. No paid test without authorization.
+
+## 10. Standing experiment and evidence rule (owner instruction, 2026-12-08)
+Default model: BWAI Spicy only. Use Spicy 2 only on explicit request. Keep separate model-specific logs: [Spicy](references/BWAI-Spicy/EXPERIMENTS.md) and [Spicy 2](references/BWAI-Spicy-2/EXPERIMENTS.md). Historical tests in EVIDENCE.md with unidentified model remain unclassified; do not retroactively label them Spicy. Read the relevant model log before drafting subsequent experiments.
+
+Whenever the user sends a generated BWAI test video, review the actual video and update the Motion Director's appropriate evidence log during that turn when the source and plugin editing tools are accessible. Preserve exact original and enhanced prompt text when known, note uncertain prompt lineage/settings, actual metadata, timestamps, motion compliance, unintended changes, and evidence strength. Separate observations from hypotheses; never infer that a prompt phrase caused an effect from one run. Do not silently change the original source-based Prompt Builder or its source notes. Keep the two methods independent. Do not generate or spend credits. No repeated authorization for routine evidence additions is required; unrelated edits, paid tests, or destructive changes require separate authorization. When editing tools are unavailable, explicitly report the unsaved findings; do not claim a save. Avoid bundling private media. Maintain a versioned plugin update and read back the saved evidence to verify persistence.
+
+Enhancer workflow: provide the initial prompt; user pastes into BWAI and shares its rewrite; review fidelity and added instructions without rewriting; user generates from the enhancer text unchanged; inspect resulting clip, then document. Do not repeatedly polish the enhancer output before generation. Compare base vs enhanced prompt as text; causality requires matched controlled generation trials. Use the actual selected duration (2 s is the current experimental setting, not a verified universal minimum). A continued shot may use the previous last frame, but record the reference change; it is not a controlled comparison with the prior shot.
+
+## 11. December 10 technical archive — incorporated 2026-12-11
+Read [TECHNICAL-ARCHIVE-2026-12-10.md](references/TECHNICAL-ARCHIVE-2026-12-10.md) for non-explicit aggregate findings. This is an unclassified series, not additional verified Spicy or Spicy 2 trials. Do not merge counts or infer motion compliance from pixel statistics. H3 is a reported enhancer label, not verified video-model identity.
+
+Apply the archive as a general review and provenance checklist for authorized non-sexual video work:
+- Record actual selected duration, model label, enhancer label, reference identifier and whether a clip is a continuation. Distinguish reported from independently verified settings.
+- In reviews, compare the actual input (if verified), first frame, intermediate frames and last frame; do not assume a continuation starts from the intended frame. Check exposure, white balance, contrast, saturation and natural skin tones separately. Full-frame statistics are descriptive, not calibrated exposure or identity measurements. The candidate color-preservation wording is unvalidated; do not claim it fixes drift.
+- Match written timing to actual selected duration, and verify dimensions and duration from the generated file rather than the prompt. Do not infer resolution or duration limits from observed values.
+- Compare original and enhanced text for missing constraints, added camera/audio instructions, timing changes and count inconsistencies. Preserve source versions. An unchanged pair is not an enhancer experiment. No causal claim without matched controls.
+- For quantitative reviews record sample count, sampling interval, metric definition, and provenance; never call sampled measurements a full-frame export. Do not equate edge variance with sharpness or perceptual quality, or endpoint agreement with temporal continuity. Audio stream metadata does not verify sound content.
+- Keep this archive separate from the independently authored Prompt Builder and original model-specific logs. No private source media or sensitive prompts are bundled. Do not assert a success percentage or a verified optimization from these diagnostics.
+
+## 12. Routine evidence maintenance — owner authorization 2026-12-11
+When the owner supplies or requests incorporation of new eligible BWAI research or neutral test findings, update the appropriate evidence references and Director guidance, preserve the independent Prompt Builder, validate the package, publish the next version of this existing private plugin, and read back the release and affected files. No repeated GO is required for routine evidence-only updates. Use current source and guarded release updates; stop and report conflicts or unavailable access. Do not assume external repositories automatically synchronize. This authorization does not extend to paid generation, private-media uploads, sharing changes, destructive edits, or unrelated projects. Never claim an update that was not verified.
+
+
+---
+
+# SOURCE FILE: BWAI/skills/bwai/references/BWAI-Spicy-2/EXPERIMENTS.md
+
+> Original repository path: `BWAI/skills/bwai/references/BWAI-Spicy-2/EXPERIMENTS.md` | Source blob SHA: `72eee28fe9dc6e85f5e913b95e634b3c8ac54376`
+
+# BWAI Spicy 2 — experiment log
+Inactive unless explicitly selected by the owner. No model-confirmed Spicy 2 tests recorded. Do not transfer Spicy-specific findings as verified Spicy 2 behavior. Historical unclassified clips remain in ../EVIDENCE.md.
