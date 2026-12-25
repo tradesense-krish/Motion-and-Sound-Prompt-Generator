@@ -22,3 +22,22 @@ Source: current private ChatGPT BWAI release 1.4.2 (`splugrel_6b214430b9c08191bb
 - added: `BWAI/skills/bwai/references/BWAI-Spicy/BW-T09.md`
 - added: `BWAI/skills/bwai/references/BWAI-Spicy/BW-T10.md`
 - updated: `BWAI/skills/bwai-prompt-builder/SKILL.md`
+
+## 2026-12-25 — release 1.4.3 and BWAI support clarification
+
+Source: user-provided BWAI support reply dated 2026-12-25, already incorporated into the active package files in this repository. This synchronization record documents the GitHub documentation alignment; it does not claim a new plugin publication or a new generation experiment.
+
+- Confirmed the support clarification is recorded in `BWAI/skills/bwai/references/PROMPT-ENHANCE-GUIDANCE.md` as **SUPPORT-REPORTED**, not as a generated-video test or public technical specification.
+- Confirmed the Motion Prompt Director (`BWAI/skills/bwai/SKILL.md`, v1.3.1) routes Prompt Enhance work for Spicy and Spicy 2 through that reference.
+- Confirmed the Prompt Builder (`BWAI/skills/bwai-prompt-builder/SKILL.md`, v1.1.3) reads the same reference and audits actor labels, body parts, left/right and screen directions, while/then timing, action counts, stationary constraints, camera changes and invented movements.
+- Support says Prompt Enhance uses model-specific instructions and works from the current starting image, prompt and selected clip length; it does not search a separate knowledge base.
+- The practical rules documented are distinct visible actor labels, named body parts, one clear movement per beat, **while** for simultaneous actions, **then** for sequence, and explicit clarification of whose left/right is meant.
+- Timing, joint angles and repetition counts are approximate. The enhanced text must be checked before generation; for short clips, remove optional movements and keep the camera still when no camera move is wanted.
+- The eight-second blue/red example is preserved in the guidance reference as a support illustration, not a tested output.
+- Spicy and Spicy 2 generation logs remain separate and unchanged. The support reply is not counted as a model test and does not establish identical behavior or a performance improvement across the two models.
+- Updated the repository root README to release 1.4.3 and the current unified default package workflow. Historical experiment logs, archival playbooks, technical findings and restricted evidence records were preserved.
+- No video generation, paid model call, media upload, or credit spend was performed.
+
+## Verification
+
+This record is complete only after the updated root README and this synchronization file have been fetched back from GitHub `main` and their contents checked.
