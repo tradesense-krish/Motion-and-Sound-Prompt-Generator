@@ -40,4 +40,4 @@ Source: user-provided BWAI support reply dated 2026-12-25, already incorporated 
 
 ## Verification
 
-This record is complete only after the updated root README and this synchronization file have been fetched back from GitHub `main` and their contents checked.
+Verified after commit: the updated root README and this synchronization file were fetched back from GitHub `main`; both returned the expected release 1.4.3, 2026-12-25 support-guidance and unified-workflow content.
