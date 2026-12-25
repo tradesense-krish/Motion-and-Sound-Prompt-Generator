@@ -202,3 +202,83 @@ For each new submission, record:
 - Challenge themes are not a substitute for current server rules; use the separate compliance section above.
 
 **Evidence rating:** High confidence for the challenge formats and stated rules as transcribed from admin posts; low/no confidence for any inferred prompt technique because the actual entries and prompts are absent.
+
+
+---
+
+## 5. Community feature suggestions and workflow discussions (May–December 2026)
+
+**Source:** User-provided Discord message excerpts. The channel name was not included in the paste, so this is recorded by content rather than guessing a channel.  
+**Evidence classification:** Primarily community suggestions, with some admin/helper replies and user-reported experiences. Suggestions are not proof that a feature was implemented unless an admin explicitly confirms implementation.
+
+### 5.1 Directly relevant to prompt construction and character continuity
+
+- **May 6, 2026 — Anima reference-image suggestion:** A user requested reference-image support in Anima prompting to reduce the amount of manual tag prompting. This is a feature request, not confirmation that Anima supports reference images.
+- **May 10, 2026 — reference-pose and reference-face suggestion:** A user asked for more specialised reference controls, specifically pose and face references. No implementation confirmation appears in the supplied excerpt.
+- **May 24, 2026 — tag discovery and autocomplete:** Users requested a searchable tag overview organised by categories (for example, face/emotion or demi-human), a larger autocomplete suggestion limit than 30, and alphabetical sorting as an alternative to popularity-based sorting. These are image/tag workflow requests, not motion syntax.
+- **Nov 11, 2026 — multiple-character prompting:** A user requested separate prompt areas for a second character in the same image. This identifies a practical weakness in single-prompt character separation, but does not establish that separate prompt fields exist.
+- **Nov 18, 2026 — negative-prompt snippets:** A user proposed attaching a negative-prompt snippet to a normal snippet so that using the positive character/feature snippet automatically injects its associated exclusions. The example was constraining a dragon's horn style when image-reference support is unavailable. This is a useful design concept for reusable prompt modules, but it remains a suggestion in this excerpt.
+- **Dec 7, 2026 — helper advice for OC consistency:** A helper suggested putting the complete original-character description into a saved snippet, then prompting only the action the character should perform. The helper said this should theoretically avoid having to describe the OC again each time. This is community/helper advice, not a controlled consistency test.
+- **Nov 2–3, 2026 — character/model mismatch:** A user reported a character generating with incorrect ears despite using a model character prompt. A helper explained that character lists are controlled by model creators and may be stale; they suggested trying other model variants, restoring the franchise name in the prompt, and using a character sheet as a reference image with SeeDream. An admin separately said newer Anima models seemed better at artist tags in their own experience. These are model- and character-specific community observations, not universal rules.
+- **Nov 9–10, 2026 — SeeDream reference ordering:** Users requested a recently-used reference-image list and the ability to drag reference images to change their order/number. This indicates that reference order and selection workflow matter to users, but the excerpt does not prove that changing order changes model weighting or output.
+- **Dec 6, 2026 — character-sheet workflow suggestion:** A helper suggested asking another AI to produce a natural-language character description from a character image, then using Anima to recreate it; alternatively, create a character sheet with SeeDream and use that sheet as a reference image. Treat this as an unverified workflow idea requiring controlled comparison.
+
+**Prompt-system implications to investigate later**
+1. Support reusable character identity blocks/snippets separately from per-shot action instructions.
+2. Consider optional paired positive/negative snippet modules for recurring character or anatomy constraints.
+3. For multi-character scenes, explicitly label each subject and bind each action to the correct subject; investigate whether the platform offers per-character prompt fields.
+4. Treat reference-image order, role (face/pose/identity/style), and character-sheet usage as separate test variables. Do not assume they have distinct model-side semantics unless tested.
+5. Keep model-specific character-library freshness separate from prompt quality: an inaccurate base character entry may require explicit corrective description or a different model.
+
+### 5.2 Video and motion-related user observations
+
+- **May 11, 2026 — video history thumbnails:** A user requested displaying a representative frame from each generated video in private statistics/history to make videos easier to identify. This is a library/UI request, not a generation technique.
+- **Nov 12, 2026 — BWAI Spicy video cost:** A user liked Spicy videos but considered them expensive and suggested a lower-quality, cheaper mini version. This is pricing/product feedback, not evidence about video quality or prompt performance.
+- **Nov 15–16, 2026 — comic continuity question:** A user asked how to maintain continuity in a BWAI comic. A moderator redirected them to a more relevant prompt-craft channel, but no actual continuity answer was included. This is a lead for further channel research, not a resolved technique.
+- **Nov 15–16, 2026 — Seedance vs MiniMax comment:** A user said MiniMax made many face errors during motion and cost more, while Seedance 1.5 had been good for simple animation without face morphing; they also said MiniMax followed instructions well. This is a single user's subjective comparison with no clips, prompts, settings, or repeat tests. Record as a hypothesis to test, not a model ranking.
+- **Dec 20, 2026 — MiniMax H3 duration request:** A user asked whether the maximum video duration could be extended to 30 seconds. This is a feature request and does not confirm current or future duration limits.
+- **Dec 18, 2026 — video challenge previews:** A user requested a video indicator on challenge preview cards so video entries are distinguishable from still images. This is UI feedback only.
+
+**Motion-research implications**
+- Face identity stability during motion is a specific evaluation dimension worth adding to model comparisons (alongside instruction adherence, motion naturalness, and temporal consistency).
+- Simple animation and complex action should be tested separately; one user's report is not enough to conclude that a model is better for either.
+- Comic/story continuity needs dedicated research from the prompt-craft channel; the current excerpt contains the question but not the answer.
+
+### 5.3 Prompt workflow, iteration, and asset organisation
+
+- **May 14, 2026 — remix discovery:** Users discussed the visibility of the Remix control on Explore thumbnails. This may help discover reusable community prompts where remixing is enabled, but does not establish prompt quality or whether the original prompt is complete.
+- **May 2026 — bookmarks and saved posts:** Users requested a separate save/bookmark function for other users' posts, distinct from likes, to retain useful examples without using likes as personal bookmarks. Later messages again requested easier access to saved examples.
+- **Oct 29–30, 2026 — mobile settings friction:** A user described the many taps needed to reach settings and adjust custom aspect ratios on mobile. An admin then confirmed adding an unassigned-folder option, quick delete from the create-page context menu, and aspect-ratio selection directly on the mobile create bar.
+- **Nov 9, 2026 — snippet edit history:** A user requested version history for snippets, limited to the latest 10 edits, to make prompt experimentation reversible without external version tracking. No implementation confirmation appears in this excerpt.
+- **Nov 29–Dec 1, 2026 — global and local folder assignment:** A detailed discussion proposed keeping global auto-add folders while also allowing per-generation folder selection, with recreated images inheriting their original folder(s). One suggested combining global and local selections by union. This is an asset-management workflow proposal, not prompt syntax.
+- **Dec 13, 2026 — custom folder ordering and bookmarks:** A user reported that auto-added images appeared at the bottom of a custom-sorted folder and requested a second bookmark type and custom bookmark colours. This may affect how prompt iterations and preferred outputs are tracked.
+- **Dec 6, 2026 — MCP folder operations:** A user proposed folder-aware MCP tools for listing, creating, modifying, and adding/removing images from folders, plus folder selection in image/video generation and folder-filtered image listing. This is a user feature request, not confirmation of current MCP capabilities.
+- **Nov 21, 2026 — post-generation text:** A user requested adding text and speech bubbles after image generation because some models do not handle text well. This may be relevant to comic production workflow, but it is not a video dialogue or audio-generation technique.
+
+### 5.4 Platform capacity, queue fairness, and unrelated product feedback
+
+- **May 5–7, 2026 — bulk generation limits:** Users and moderators discussed limiting simultaneous generation to protect queue fairness, including the effect of very large numbers of concurrent tabs/jobs on other users. A helper explained that the queue is a mix of model queues and users. This is operational context; it does not imply that opening multiple tabs improves throughput.
+- Other discussions covered payment methods, daily rewards, notifications, moderation flags, profile covers, artist search, content filters, folder management, avatar rings, and general UI issues. These do not contribute directly to motion/sound prompt engineering and are not expanded here.
+- **Dec 3, 2026 — regional payment and reward differences:** Users reported payment/reward availability varying by region. This is product-access feedback only.
+
+### 5.5 Evidence boundaries and follow-up
+
+**Stronger evidence in this excerpt**
+- Admin confirmation that certain mobile create-page and folder-management UI changes were added (Oct 30, 2026).
+- Helper's explicit snippet suggestion for preserving an OC description while changing only the action (Dec 7, 2026), classified as practical advice but not experimentally validated.
+- Multiple users independently raised needs around reference-pose/face control, multi-character prompting, and reference-image ordering. This demonstrates recurring workflow pain points, not the effectiveness of a particular solution.
+
+**Unverified hypotheses to test**
+- Whether reusable character snippets measurably improve identity consistency across different actions/scenes.
+- Whether face/pose/character-sheet references produce distinct benefits and whether their order matters.
+- Whether MiniMax H3 is more instruction-faithful but less stable in facial identity than Seedance for comparable prompts/settings.
+- Whether separating each character's description/action into dedicated prompt fields improves subject-action binding.
+- Whether negative-prompt snippets reduce recurring anatomy/style errors without suppressing desired details.
+
+**Do not adopt as established rules**
+- Do not claim Anima reference-pose or reference-face controls are available based on the May suggestions.
+- Do not claim a feature request was implemented unless an admin explicitly confirms it or the current UI is checked.
+- Do not rank video models from the single Seedance/MiniMax anecdote.
+- Do not infer that reference-image ordering changes model attention or weighting.
+
+**Evidence rating:** Moderate confidence for the existence and wording of the community requests as transcribed; low confidence for performance claims and proposed prompting workflows because no paired prompts, settings, outputs, or repeat tests were supplied.
