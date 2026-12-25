@@ -1456,3 +1456,326 @@ Source: user-provided screenshot of the BWAI Spicy Prompt information tooltip, I
 - For silent or non-dialogue shots, do not introduce dialogue or a spoken language merely to fill a field.
 - Respect the user's requested preservation block and camera constraints; avoid duplicative scene description or conflicting locks. The tooltip does not claim that any preservation instruction guarantees fidelity.
 - Keep the original and enhancer output separate, generate the enhancer text unchanged during the user's experiment workflow, and evaluate actual results. Exact audio continuity is not established by this tooltip.
+
+
+---
+
+# SOURCE FILE: BWAI/skills/bwai/references/EVIDENCE.md
+
+> Original repository path: `BWAI/skills/bwai/references/EVIDENCE.md` | Source blob SHA: `52dba16d7cb3c856702068a2056c6dd59120391f`
+
+# BWAI personal evidence and lessons
+Date: 2026-12-08. Unofficial user experiments; not vendor documentation. No personal media bundled. Both source MP4s were re-probed in this session; the prior visual contact sheets were reopened. Prior review notes provide the audio levels; specific sounds were not verified by listening. Exact model revision, seed, costs and full UI settings not recorded. Requested input dimensions are not measured input dimensions.
+
+| Field | BW-01 | BW-02 |
+|---|---|---|
+| Source filename | wxeNNsisM6.mp4 | yqDx6Z9Rxe.mp4 |
+| Video duration | 5.000 s | 2.000 s |
+| Dimensions | 670 × 512 | 670 × 512 |
+| Frame rate | 30 fps | 30 fps |
+| Frames | 150 | 60 |
+| Style | Continuous narrative | Structured detailed sections |
+| Written duration | Not specified in text; 5 s job | 5 s, despite selected 2 s |
+| Audio mean/max (prior review) | -51.8/-28.8 dB | -23.5/-11.5 dB |
+| Visual samples | 10, 0–4.5 s at 0.5 s intervals | 10, 0–1.8 s at 0.2 s intervals; prior review also inspected endpoint |
+
+SHA-256 (reverified):
+- BW-01: da2cf6f912bb1fc33d7aa5eda1977dc92c5cf0d28ae9946fdf10cd93914922ee
+- BW-02: 58f7b6ffd85a22eb405c05d0b86b3d2e515482b72af2f8bc66b33a36977c27e7
+
+## BW-01 source prompt (as provided)
+A single continuous eye-level shot with a gentle, smooth zoom-out that widens just enough to hold all four people in a vertical portrait frame. The woman walks in from the left with a natural stride, her hair and the fabric of her outfit shifting softly, and the man in the blue kurta and the gray-haired man in the black shirt ease apart to open a space between them; she steps in close between them, and the two standing men lean inward until their shoulders press against hers. At the same moment the man in the white shirt rises smoothly into a raised, upright half-kneel in front of the black-shirt man, slightly toward her, his head staying above the chest level of the standing group. Her left arm slides behind the blue-kurta man and her left palm settles on his waist from behind while her right palm comes to rest on the kneeling man's shoulder, all four bodies held close with warm, happy expressions, and the group settles and holds the pose through the final beat. Soft indoor room tone with faint fabric rustle and quiet footsteps, warm natural breathing; everyone stays silent with lips closed and no music.
+
+Maintain exact facial identity, hairstyle, body build, clothing and relative heights from the starting frame for all four people, natural anatomy and hands, seamless unified background, clean visuals with no on-screen text.
+
+Observed: 0–1 s woman turns and begins approach; 1–2 s approaches, white shirt lowers; 2–3 s group forms, kneeling and reaching; 3–4 s arm adjustments and inward lean; 4–4.5 s sampled close portrait hold. Composite division disappears as scene merges. White-shirt man lowers from standing, not rises. Output landscape. Hidden hand contact and precise height, identity fidelity and individual sound effects not verified. Indoor room tone mismatched the garden setting in the instruction, not necessarily rendered audio.
+
+## BW-02 source prompt (as provided)
+Create an ultra-realistic, high-definition, 5-second continuous video using the uploaded composite reference image with dimensions of 1900 × 1448 pixels.
+
+REFERENCE IDENTIFICATION
+
+* Left section: The woman joining the group.
+* Right section: Three men wearing a blue kurta, black shirt and white shirt.
+* Treat all four individuals as separate, permanently locked character identities.
+
+SCENE AND BACKGROUND
+
+Use the woman’s original background from the left section as the common background for the entire scene. Seamlessly integrate all four people into this environment. Remove the original division between the two photographs.
+
+Maintain consistent lighting, natural shadows, perspective and photographic realism throughout the video.
+
+CHARACTER MOVEMENT AND POSITIONING
+
+The woman naturally walks toward the three men. The blue-kurta man and the gray-haired man wearing the black shirt slightly move apart, creating just enough space for her to stand very closely between them.
+
+Simultaneously, the white-shirt man moves slightly forward and assumes a raised, upright half-kneeling position in front of the black-shirt man, positioned slightly toward the woman.
+
+Even after kneeling, his forehead should remain above the chest level of the standing individuals, using a naturally raised kneeling posture without stretching or altering his body proportions.
+
+The woman naturally reaches her left arm behind the blue-kurta man and rests her left palm on his waist from behind. She gently places her right palm on the kneeling man’s shoulder.
+
+The two standing men gently lean inward toward her, maintaining close shoulder-to-shoulder contact.
+
+FINAL PHOTOSHOOT POSE
+
+* Blue-kurta man standing on the left.
+* Woman standing immediately beside him.
+* Gray-haired man wearing the black shirt standing immediately to her right.
+* White-shirt man in a raised kneeling position in front of the black-shirt man and slightly toward the woman.
+
+All four people must remain very close together. The final pose should express the warmth, happiness and affection of a family reunion after a long separation.
+
+Create the emotional feeling of a group hug without requiring everyone to physically embrace. Maintain comfortable body contact, natural expressions and realistic hand placement.
+
+Keep the woman’s outfit clearly visible from the front.
+
+STRICT APPEARANCE PRESERVATION — HIGHEST PRIORITY
+
+* Preserve the exact original facial identity of every person throughout every frame.
+* Preserve facial features, facial structure, hairstyle, skin tone and age appearance.
+* Preserve original body shape, body size, build and natural physical proportions.
+* Preserve everyone’s original clothing exactly, including design, color, material, embroidery, fit, coverage and accessories.
+* No clothing additions, removals or alterations.
+* All three men have an intended standing height of 177 cm.
+* The woman’s height must not exceed 174 cm.
+* Maintain accurate relative height differences.
+* Do not slim, enlarge, broaden, shorten, stretch or reshape anyone.
+* Do not sacrifice identity or body consistency to accommodate the composition.
+
+ACTION TIMELINE
+
+0–1.5 seconds: The woman approaches the group naturally while the two standing men create space.
+
+1.5–3.5 seconds: She takes her position between the two men. The white-shirt man smoothly assumes his raised kneeling position. The woman naturally positions her hands on the blue-kurta man’s waist and the kneeling man’s shoulder.
+
+3.5–5 seconds: All four people settle into the final close, affectionate reunion pose and hold it naturally for the photoshoot.
+
+CAMERA AND CINEMATOGRAPHY
+
+Use a single continuous shot with a gentle, smooth zoom-out to accommodate all four people.
+
+Maintain a close group portrait composition. Avoid excessive zoom-out or unnecessary empty space around the group.
+
+Use an eye-level camera perspective, realistic depth of field, smooth natural movement, sharp facial details, realistic hand placement and professional photographic lighting.
+
+MANDATORY OUTPUT FORMAT
+
+* Input reference: 1900 × 1448 pixels.
+* Output aspect ratio: 9:16 vertical mobile-screen format.
+* Target output resolution: 1080 × 1920 pixels, Full HD.
+* Duration: 5 seconds.
+* Naturally extend the background vertically to accommodate the mobile-screen composition.
+* Keep all four people comfortably within the frame.
+* Do not stretch, compress, resize or distort individuals to fit the vertical format.
+
+NEGATIVE CONSTRAINTS
+
+No face changes, identity swapping, facial morphing, body resizing, body slimming, wardrobe changes, additional clothing, missing accessories, incorrect height differences, excessively low kneeling, unnatural stretching, unrealistic hand placement, floating hands, extra fingers, extra limbs, duplicated people, additional people, flickering, sudden movements, camera shaking, split screens, collage borders, background switching or excessive zoom-out.
+
+Observed: 0–0.4 s turns; 0.4–0.8 s approaches and white shirt steps forward; 0.8–1.2 s lowers toward kneel and woman reaches; 1.2–1.6 s group adjusts arms and moves closer; 1.6–1.8 s woman turns head toward camera and group forms. Previous endpoint review notes residual seam, angled torso and hidden hand placement unverified. At 1.8 s a vertical background discontinuity remains visible. Actual output is 2 s and landscape; exact relative heights and facial fidelity not verified. No isolated speed-term test.
+
+## Lessons
+| ID | Evidence and count | Corrective instruction and check |
+|---|---|---|
+| BW-L01 | Two runs show overlapping turns, steps, kneeling and arm adjustment | Assign each actor a specific action, use concurrent connectors; inspect each endpoint. Arbitrary four-person choreography is not guaranteed. |
+| BW-L02 | One run: 5 s written timeline compressed to 2 s | Match written duration to selected setting; verify actual duration and final hold. Mechanism not proven universal. |
+| BW-L03 | Both runs landscape despite portrait wording | Set format in UI if supported; check actual dimensions, never promise 1080p from prose alone. |
+| BW-L04 | First prompt says rises, standing person lowers; second also lowers | Match verb to visible start posture; use lowers into an upright half-kneel for standing start. |
+| BW-L05 | First seam disappears; second residual seam visible | Specify common background, consider unified input, inspect transition and endpoint. Cause not isolated. |
+| BW-L06 | Style and duration changed together | Do not rank prompt styles or Spicy vs Spicy 2; controlled one-variable tests needed. |
+| BW-L07 | Owner preference established in prior chat | One continuous English prompt; actor anchors, anatomical motion, brisk controlled pace, scene locks and no additional actions. Not an experimentally isolated optimization. |
+
+## New lesson format
+ID/date, model/revision if known, prompt and settings, source identifier, actual output metadata, observed result and count, confirmed/suspected cause, smallest remedy, preventive check, and remaining uncertainty. Keep media private unless explicitly authorized.
+
+
+---
+
+# SOURCE FILE: BWAI/skills/bwai/references/PROMPT-ENHANCE-GUIDANCE.md
+
+> Original repository path: `BWAI/skills/bwai/references/PROMPT-ENHANCE-GUIDANCE.md` | Source blob SHA: `1143f938a22e37531dede9784af7eb11276b45fd`
+
+# BWAI Spicy and Spicy 2 — Prompt Enhance support clarification
+
+**Recorded:** 2026-12-25  
+**Source:** User-supplied reply from BWAI support.  
+**Scope:** BWAI Spicy and BWAI Spicy 2 Prompt Enhance.  
+**Evidence class:** SUPPORT-REPORTED. This is not public technical documentation, source-code inspection, or a generated-video experiment. Do not count it as a model test or add it to either experiment log.
+
+## 1. What Prompt Enhance does
+
+BWAI support says Prompt Enhance uses instructions written specifically for Spicy and Spicy 2. It works from three stated inputs:
+
+1. The current starting image.
+2. The user's prompt.
+3. The selected clip length.
+
+Support says it does **not** search a separate knowledge base. The reply does not disclose the internal implementation beyond that statement.
+
+**Practical interpretation:** Treat Enhance as a model-specific prompt transformation conditioned on the current starting image, prompt and duration. Do not assume it automatically looks up our GitHub notes, earlier conversations, reusable movement snippets, saved Prompt Lists or a separate motion library. If a movement or constraint must be considered, put it explicitly into the current prompt. This is a workflow recommendation, not a claim about undisclosed internal implementation.
+
+The starting image supplies the visual context; the prompt describes the requested choreography; the clip length constrains the available time. The enhanced result is still text that must be checked. Support does not promise that every direction, action, count or constraint will survive unchanged.
+
+## 2. Motion-writing rules reported by support
+
+For precise motion:
+
+- Give every relevant person a distinct label grounded in the current image: clothing, screen position, posture or a visible feature. For example, “the person in the blue shirt at screen-left” and “the person in red at screen-right.” Recheck labels for every new starting image.
+- Name the body part that moves. Prefer “raises their own right forearm” over an ambiguous “raises the arm.”
+- Describe one clear movement per beat for each person. Multiple people may move during the same beat when each person's action is separately identified.
+- Use **while** for actions happening at the same time.
+- Use **then** for actions happening in sequence.
+- Specify whose left or right is meant. Distinguish the actor's own anatomical left/right from the viewer's screen-left/screen-right. For example, “his own right forearm” identifies anatomy; “toward the left edge of the frame” identifies screen direction.
+- Align the beat timeline to the actual selected clip length. Do not paste an eight-second timeline into a shorter generation.
+
+A beat is a time interval within the same shot; it does not imply a camera cut.
+
+## 3. Support's eight-second example
+
+The following example is reproduced from the support reply as an illustration, not as a tested result:
+
+> **0–3 s** — The person in blue slowly raises their right forearm, keeping their elbow at their side, while the person in red takes two steps toward the left edge of the frame.  
+> **3–6 s** — The person in blue waves twice at the wrist. The person in red stands still.  
+> **6–8 s** — Both lower their hands and face the camera. The camera stays fixed throughout.
+
+Why this structure is useful:
+
+- Labels help keep the two people distinct.
+- Forearm and wrist are named instead of leaving “move” undefined.
+- “While” makes the first pair of actions concurrent.
+- The next time range separates the next movement from the first.
+- The red-clothed person's stationary state is explicit during the second beat.
+- The final beat states the endpoint and keeps the camera fixed.
+
+## 4. Approximation limits and short-clip discipline
+
+Support explicitly cautions that timing, joint angles and repetition counts are approximate.
+
+- Treat time ranges as choreography guidance, not frame-accurate keyframes.
+- Treat “two steps” or “waves twice” as requested approximate counts, not guaranteed exact counts.
+- Do not rely on exact joint-angle values or uncalibrated degrees.
+- Do not report exact timing, joint geometry or repetition compliance without reviewing the rendered clip.
+- For a short clip, cut optional movements and keep the camera still when no camera move is required. This is support's practical recommendation, not a guarantee.
+
+## 5. Pre-generation Enhance audit
+
+Keep the original prompt and enhanced prompt as two separate records. Compare the actual text before generating.
+
+1. **Actor labels:** Are the same people identified, with no swapped or merged characters?
+2. **Body part:** Is the intended arm, hand, wrist, head, leg or other part still named?
+3. **Direction:** Did left/right, toward/away, screen direction or the destination change?
+4. **Beat order:** Are simultaneous actions still simultaneous? Did a sequential action move earlier or later?
+5. **Action count:** Were actions added, removed, repeated or combined?
+6. **Timing:** Does the beat structure still fit the selected clip length?
+7. **Stationary parts/people:** Did Enhance introduce movement where the prompt required stillness?
+8. **Camera:** Did it add zoom, pan, tilt, cuts or camera movement that was not requested?
+9. **Extra choreography:** Did it invent gestures, expressions, steps, turns or other actions?
+
+If directions change or extra actions appear, do not accept the rewrite blindly. Review it and decide whether to undo/retry or make a separate corrected prompt. For a controlled enhancer experiment, preserve the exact enhanced output and test it unchanged; record any correction as a separate prompt version.
+
+## 6. How this connects to our reusable-movement study
+
+**Reusable Individual Movement (RIM) is our internal working method, not a named BWAI feature.** A reusable movement note stores wording for an action; it is not a captured motion track, absolute coordinate path or automatic memory inside Prompt Enhance.
+
+For reuse, keep the movement description compact and explicit: actor label, body part, current starting contact/orientation, direction, action, endpoint and any body parts that must remain still. Adapt it to the current starting image every time.
+
+Example: if the person is now slightly farther back, write that the person moves a little farther backward **from their current position in the starting image**, then settles at the requested endpoint. Do not assume the model will return to the location from an earlier test or replay the exact spatial path of a previous generation. This is the safest prompt-writing interpretation of the stated image-conditioned workflow; the exact spatial behavior still needs a controlled video test.
+
+The support reply does not establish that Enhance can retrieve RIM snippets, GitHub notes or previous movement prompts. Copy the chosen movement wording into the current prompt when it matters.
+
+## 7. Prompt Lists are not a motion library (integration unverified)
+
+The BetterWaifu website changelog describes Prompt Lists as saved lists of prompt variations that can be inserted with a #keyword and advanced in order or randomly; Turbo Run can queue multiple variations. The described creation flow uses tag autocomplete, bulk paste, or Character/Idea Library selections, and the interface permits one list per prompt.
+
+That description does **not** establish that Prompt Lists record a person's movement, store a reusable motion trajectory, or are automatically searched by Prompt Enhance. It also does not confirm that free-form motion snippets are supported in every video prompt field. Treat Prompt Lists as a variation/batch feature unless a direct UI test proves more. A list of movement-text variants may be worth testing, but do not present it as a verified movement-preset feature.
+
+## 8. Identity and appearance boundary
+
+The support reply gives no guarantee of facial identity preservation, identity recovery after a face turns away, or appearance locking. A motion prompt can request that the same person's facial features, hairstyle, clothing and body proportions remain consistent, but that wording is not a proven fix. Inspect frames where the face is visible. When the face is fully hidden, identity continuity cannot be visually confirmed from that frame alone.
+
+## 9. Model separation and evidence handling
+
+The support reply explicitly covers Prompt Enhance for both Spicy and Spicy 2. That shared statement does not establish that the two video models have identical motion quality, prompt adherence, output behavior or generation limits.
+
+- Record this once as shared support-reported guidance; do not count it as a Spicy or Spicy 2 generation.
+- Keep Spicy and Spicy 2 generation evidence in their separate logs.
+- Keep the earlier Spicy-only interface tooltip (“the start frame already defines the scene”) scoped to Spicy. This support reply does not extend that separate tooltip to Spicy 2.
+- No success rate, quality improvement or causal claim follows from the support reply alone.
+
+## 10. Practical short-clip pattern
+
+For a short clip, use one main movement per person per beat, clear actor labels, explicit body parts, an unambiguous direction, and a simple endpoint. State what remains still. Use “while” only for truly simultaneous actions and “then” for sequential actions. Keep the camera fixed if no camera move is wanted. Add complexity only when the selected duration provides room.
+
+This is an operational summary of support's advice, not a guaranteed provider rule.
+
+
+---
+
+# SOURCE FILE: BWAI/skills/bwai/references/TECHNICAL-ARCHIVE-2026-12-10.md
+
+> Original repository path: `BWAI/skills/bwai/references/TECHNICAL-ARCHIVE-2026-12-10.md` | Source blob SHA: `34c675dca55fec45adc8b62015e0b07177da46ef`
+
+# BWAI technical findings — archival summary
+Date of source: 2026-12-10 | Incorporated: 2026-12-11
+Source: https://github.com/tradesense-krish/Motion-and-Sound-Prompt-Generator/blob/main/BWAI/BWAI_TECHNICAL_FINDINGS.md
+Source blob SHA: cfb63672aa8dd35d1c71b512ec7983439db126bc
+Scope: non-explicit aggregate diagnostics and general text observations. No private media, explicit prompts or choreography evaluation. This is an unclassified series, not verified Spicy/Spicy 2 evidence.
+
+## Inventory and provenance
+13 files, 3,690 reported video frames, 123.033 seconds total video-stream duration (sum of displayed rounded values). Two independent sequences (001 and 013) and eleven reported continuation references (002–012); exact reference selection unverified. 2,852 archived CSV rows: 31 sampled rows for each of EXP-001 and 002; one row per reported frame for EXP-003–013. Earlier archival consolidation rechecked FFprobe metadata: H.264, AAC stereo 44.1 kHz. Audio content unverified. Generation model unverified; H3 is the reported enhancer label only. No assignment to Spicy or Spicy 2.
+
+## Aggregate endpoint measurements
+| ID | Video s | Dimensions | Frames | CSV rows | Brightness Δ | Saturation Δ | Contrast Δ | Edge variance Δ |
+|---|---:|---|---:|---:|---:|---:|---:|---:|
+| EXP-001 | 15.000 | 512 × 910 | 450 | 31 | -10.06% | +5.75% | +1.89% | +82.79% |
+| EXP-002 | 15.000 | 512 × 912 | 450 | 31 | +13.22% | -9.08% | +4.37% | +147.98% |
+| EXP-003 | 5.000 | 512 × 908 | 150 | 150 | -2.03% | +6.61% | +1.08% | +127.48% |
+| EXP-004 | 5.000 | 512 × 908 | 150 | 150 | -4.28% | +16.15% | -3.89% | +288.16% |
+| EXP-005 | 10.007 | 512 × 904 | 300 | 300 | -6.81% | +5.90% | +3.58% | +293.04% |
+| EXP-006 | 10.000 | 512 × 904 | 300 | 300 | -0.20% | +2.67% | -4.15% | +160.35% |
+| EXP-007 | 10.007 | 512 × 902 | 300 | 300 | -2.61% | -5.07% | +10.78% | +184.75% |
+| EXP-008 | 6.012 | 512 × 904 | 180 | 180 | -11.77% | -12.95% | +6.23% | +142.98% |
+| EXP-009 | 2.000 | 512 × 898 | 60 | 60 | +1.86% | +3.06% | +5.43% | +95.51% |
+| EXP-010 | 15.000 | 512 × 902 | 450 | 450 | +0.45% | +4.33% | +2.27% | +160.21% |
+| EXP-011 | 10.007 | 512 × 894 | 300 | 300 | -0.04% | +5.28% | +3.45% | +129.14% |
+| EXP-012 | 5.000 | 512 × 894 | 150 | 150 | -2.70% | +3.52% | +2.67% | +81.35% |
+| EXP-013 | 15.000 | 512 × 638 | 450 | 450 | -0.94% | -9.75% | +0.35% | -10.40% |
+
+Endpoint percent change = 100 × (final / initial − 1), calculated in the source consolidation from first and final CSV records. Brightness = global grayscale mean; saturation = global HSV saturation mean; contrast = grayscale standard deviation; edge variance = Laplacian-based proxy. CSV column names and sample granularity vary. Metrics were not recalculated from original pixels during this incorporation.
+
+## Observations and boundaries
+- Width 512 pixels in all files; height 638–912 pixels. Observed properties, not provider limits.
+- Brightness and saturation change over clips. Similar endpoints can conceal intermediate variation.
+- Edge variance is sensitive to content, scale, compression and generated textures; it is not a perceptual quality score.
+- Some enhancer text pairs replace precise preservation with broader language, add camera/audio instructions, change timing or leave inconsistent counts. EXP-005 text pair appeared identical. Text observations do not establish causality.
+- EXP-009 text specifies five seconds, file duration two seconds. Cause unknown.
+- Different references, composition, prompts and timings prevent matched comparisons. The data do not establish character count, identity, localized anatomy, camera trajectory, motion compliance, localized freezing or audio content. Do not infer model-specific success, failure mechanisms or performance gains. Potential overlap with earlier logs is unverified; do not sum counts across datasets as distinct experiments.
+
+
+---
+
+# SOURCE FILE: BWAI/.codex-plugin/plugin.json
+
+> Original repository path: `BWAI/.codex-plugin/plugin.json` | Source blob SHA: `adbec78f58e0df98bced89fc8c3c68a0a961c818`
+
+{
+  "interface": {
+    "displayName": "BWAI",
+    "shortDescription": "BWAI motion prompts",
+    "longDescription": "Write concise, natural-language image-to-video motion prompts with precise actor identification, anatomy, timing, continuity locks and lessons from real user tests.",
+    "developerName": "Krish",
+    "defaultPrompt": "Write a BWAI motion prompt for my reference image and requested action.",
+    "category": "Other",
+    "capabilities": []
+  },
+  "name": "bwai",
+  "version": "1.4.3",
+  "description": "Independent personal BWAI Spicy and Spicy 2 motion-prompt writing and evidence review skill. Prompt-only; no external tools or generation dependencies.",
+  "author": {
+    "name": "Krish",
+    "email": "eminem252life@gmail.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
