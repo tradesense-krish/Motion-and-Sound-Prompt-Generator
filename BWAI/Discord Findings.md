@@ -155,3 +155,50 @@ For each new submission, record:
 - Confidence and any unresolved questions.
 
 **Status:** Initial entries captured from the user-provided `#news` history and server rules. No independent model tests are represented in this file yet.
+
+
+---
+
+## 4. Weekly community challenge history (user-provided Discord messages)
+
+**Source and classification:** BetterWaifu admin announcements/results pasted by the user, primarily by `gero [BWAI]`. These are official challenge-format announcements and historical competition records, not technical prompt-engineering instructions. Dates below follow the Discord message timestamps as supplied. Some announcements/results may be missing between the excerpts.
+
+### 4.1 Motion-themed challenge
+
+- **Nov 25, 2024:** The NSFW weekly challenge theme was **Motion**. The announcement noted that the theme had recently appeared in `#prompt-of-the-day` and invited participants to reuse any entry.
+- **Dec 2, 2024:** Results were announced: U235 (1st), Gundog-218 (2nd), and !SirRel! (3rd).
+- **Interpretation:** This establishes that BWAI used “Motion” as a visual challenge theme and that related Prompt of the Day material may exist. It does **not** provide the actual winning images, prompts, animation instructions, or evidence about how to describe motion in a video model.
+- **Follow-up evidence needed:** Retrieve the original Motion Prompt of the Day and challenge thread, including winning images and any accompanying prompts, if available.
+
+### 4.2 Sequence/story challenge format
+
+- **Apr 14, 2025:** The NSFW challenge theme was **Sequence**. Participants were asked to submit **2–5 images**, which would be interpreted as a sequence/story.
+- The SFW challenge used the same format with a **Summer** theme.
+- Editing apps could be used to create comic panels/layouts, but judging was intended to focus more on **narrative/storytelling** than paneling or editing ability.
+- Participants could add text bubbles to images or one caption per image.
+- The deadline was stated as Apr 13, 2025, midnight EST, which appears inconsistent with the Apr 14 announcement timestamp; preserve this as a source-date inconsistency rather than silently correcting it.
+- **Apr 28, 2025:** Results for Challenge #35 were announced. The winning entries are referenced in the original Discord thread, but their images/prompts were not included in the pasted text.
+- **Interpretation:** This is a useful official example of evaluating multi-image narrative continuity. It supports testing character, setting, action, and cause/effect continuity across sequential frames. It is not direct evidence of video timing, motion syntax, or audio synchronization.
+
+### 4.3 Challenge-format and production-process observations
+
+- Weekly challenges commonly separated SFW and NSFW themes and allowed use of any AI tool in many 2024–mid-2025 announcements.
+- In several early announcements, entries were limited to three per category. From the Apr 14, 2025 Sequence challenge onward, the supplied announcements describe 2–5 images per challenge; Apr 30 and later messages repeat the 2–5 image allowance.
+- **Dec 5, 2025:** Challenge #44-era announcement explicitly allowed human editing/paintover and three submissions per challenge. This is a production-process permission, not a prompt-engineering rule.
+- Themes across the supplied history included liquid, cars, unconventional position, surprise, threesome, utopia, public indecency, rise, monster girl, post-apocalyptic, skintight, perspective, Halloween/horror, light & darkness/voyage, RPG/frontier, harem/farm, heroes & villains/feast, motion/festival, water/foreshortening, masquerade/under the sea, Christmas/snow, gym/workout/fire, torn clothes/epic, implied sex/steampunk, employee/worker/wide shot, Disney/sports, after-sex/country, dark/dim light, creatively censored/gender bender, BDSM/404-page illustration, sports, slime/armor, silhouette/styles+ocean, simulated/light, sequence/sequence+summer, selfie/perspective, tanlines/abstract, through-clothes/Arabian Nights, glowing/glitch, vibrator/sky, cyberpunk, music, video games/Soulsborne, winter/extreme sports, mismatched characters/racing.
+- Some announcements/results in the supplied paste have missing or ambiguous dates, gaps in challenge numbering, or apparent timestamp/deadline inconsistencies. Treat this as a partial archive, not a complete chronology.
+
+### 4.4 What this material does and does not tell us
+
+**Useful for our prompt-generation work**
+- Add a **multi-frame story-continuity evaluation** to our eventual test suite: 2–5 frames, one coherent narrative, with captions/dialogue optional.
+- Consider separating visual-theme compliance from narrative quality when reviewing generated sequences.
+- Search the original `#prompt-of-the-day` and challenge threads for the actual Motion and Sequence entries; the text announcements alone are insufficient to reverse-engineer successful prompts.
+
+**Not established by this material**
+- No winning prompt text or image attachments were included in the pasted excerpts.
+- No reliable syntax for motion verbs, temporal connectors, camera movement, shot transitions, sound effects, dialogue timing, or music synchronization is demonstrated.
+- Challenge winners and prize allocations are not evidence that a particular prompt technique caused success.
+- Challenge themes are not a substitute for current server rules; use the separate compliance section above.
+
+**Evidence rating:** High confidence for the challenge formats and stated rules as transcribed from admin posts; low/no confidence for any inferred prompt technique because the actual entries and prompts are absent.
