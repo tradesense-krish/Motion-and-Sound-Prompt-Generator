@@ -2,7 +2,7 @@
 
 Independent, private repository for authorized, non-sexual AI motion and sound prompt research. This repository is separate from the AI-Video-Production-Toolkit and other projects.
 
-## BWAI package — current release 1.4.3
+## BWAI package — current release 1.4.4
 
 The BWAI folder contains two distinct skill methods under one package, with a unified default workflow:
 
@@ -24,6 +24,7 @@ This is support-reported guidance, not a generation test, provider implementatio
 - [Technical findings](BWAI/BWAI_TECHNICAL_FINDINGS.md) — dated archival summary of 13 video audits.
 - [Sanitized evidence inventory](BWAI/BWAI_RESTRICTED_EXPERIMENTS.md) — aggregate numerical records and verification boundaries, not a generation guide.
 - [Director evidence](BWAI/skills/bwai/references/EVIDENCE.md), [Spicy experiment log](BWAI/skills/bwai/references/BWAI-Spicy/EXPERIMENTS.md), and [Spicy 2 experiment log](BWAI/skills/bwai/references/BWAI-Spicy-2/EXPERIMENTS.md) — retain model-specific provenance.
+- [Spicy supplementary records BW-T11 to BW-T22](BWAI/skills/bwai/references/BWAI-Spicy/BW-T11-T22-2026-12-31.md) — twelve metadata-unverified records, 2026-12-31.
 - [Historical v1.3.0 master prompt](BWAI/BWAI_MASTER_PROMPT.md) and root-level historical playbook remain archival; use the active skill files for current instructions.
 - [December 10 technical archive](BWAI/skills/bwai/references/TECHNICAL-ARCHIVE-2026-12-10.md) — unclassified aggregate measurements and limitations.
 
