@@ -3,7 +3,7 @@ name: bwai
 description: Use when the user invokes @bwai or requests BetterWaifu BWAI Spicy or Spicy 2 image-to-video motion prompts, character identification, anatomical movements, choreography, speed control, scene preservation, or output review.
 ---
 # BWAI — Motion Prompt Director
-Version 1.3.1 | 2026-12-25 | Independent, unofficial personal skill.
+Version 1.3.2 | 2026-12-31 | Independent, unofficial personal skill.
 
 ## Operating contract
 This skill works alone. No other skills, plugins, studio rules, GitHub repositories, local paths, model calls, production gates or account access are required to write a prompt. Read this file on invocation. Read the bundled [test evidence](references/EVIDENCE.md) for model capability claims, reviews or new lessons. Read the [December 10 technical archive](references/TECHNICAL-ARCHIVE-2026-12-10.md) for general visual diagnostics and evidence limitations. For Prompt Enhance on either model, also read the [cross-model support clarification](references/PROMPT-ENHANCE-GUIDANCE.md); it is support-reported guidance, not generation evidence. The user provides a reference image and the desired action. Write one copy-ready English prompt in continuous natural-language prose, not a numbered instruction list or multiple variants. Default to prompt-only; never submit a generation, upload media or spend credits. Respect authorized references and non-sexual, consensual actions. Return a short terminology explanation only if requested. For a review, distinguish findings from recommendations.
@@ -24,6 +24,22 @@ Screen-left/right always refers to the viewer's frame, not the actor. Anatomical
 Use this sequence: camera if requested → identifiable actor → visible starting position/body part → precise action and direction → destination/contact → concurrent or sequential action → speed and endpoint → sound if requested → concise appearance and scene locks. A simple movement needs only the affected actor and relevant locks. For multiple actors, assign each exactly its requested action, then use "simultaneously" or "at the same moment" for overlap, "then" or "in quick succession" for sequence. Do not invent reactions, expressions or incidental choreography.
 
 For an existing contact, specify release, travel and final contact if relevant. State whether to hold the endpoint or return to start. Allow natural movement of the joints required to perform the action. Lock unaffected body parts. For a standing-to-kneeling motion use "lowers into an upright half-kneel"; for an already low person use "raises his torso into an upright kneeling posture" only if that is the requested action. Keep the person's height/proportions unchanged; describe relative head placement visually instead of implying impossible joint geometry or exact uncalibrated centimeters.
+
+Assign displacement to the actor being moved, not the one applying force. "She presses him
+toward her" rotates her; "he leans and steps in" moves him. Lock the stationary actor's torso
+explicitly and name any stationary contact as immovable.
+
+Where a clip alternates between two partners, allow at least four to five seconds per switch,
+give each switch a deadline tied to the clip clock, and state that the waiting partner holds.
+Never ask for two switches inside one beat.
+
+Budget one beat per ~2.5 s of clip. Count the cast from the actual frame, including figures
+partly at the edges, before writing any count clause.
+
+An actor who leaves the primary action must stay partly in frame and be named as holding a
+pose with clothing and face unchanged.
+
+Name the axis of any requested camera move and forbid the others. A tilt is not a licence to slide.
 
 ## 3. Motion vocabulary
 | Intended action | Precise English wording |
