@@ -41,3 +41,14 @@ Source: user-provided BWAI support reply dated 2026-12-25, already incorporated 
 ## Verification
 
 Verified after commit: the updated root README and this synchronization file were fetched back from GitHub `main`; both returned the expected release 1.4.3, 2026-12-25 support-guidance and unified-workflow content.
+
+## 2026-12-31 — evidence batch, BW-T11 to BW-T22
+
+Twelve supplementary Spicy records from owner-supplied frames and contact sheets, committed as one consolidated file at `BWAI/skills/bwai/references/BWAI-Spicy/BW-T11-T22-2026-12-31.md`.
+
+- All twelve records are metadata-unverified. No `ffprobe` output was supplied for any clip; dimensions, duration and sampling intervals are as stated in each record and were not independently re-measured.
+- Two evidence pairs remain open: BW-T13 has no base prompt, BW-T14 and BW-T15 have no enhanced text.
+- Director 1.3.1 → 1.3.2 adds displacement assignment, switch spacing, beat budgeting, cast counting, off-action actor persistence and camera-axis rules to section 2.
+- Builder untouched at 1.1.3. Spicy 2 log unchanged. December 10 archive, restricted inventory and root playbook preserved.
+- Both manifests raised to 1.4.4.
+- No video generation, paid model call, media upload, or credit spend was performed.
