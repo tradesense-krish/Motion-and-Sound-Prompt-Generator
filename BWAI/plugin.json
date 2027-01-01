@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bwai",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "Independent personal BWAI Spicy and Spicy 2 motion-prompt writing and evidence review skill. Prompt-only; no external tools or generation dependencies.",
   "author": {
     "name": "Krish",
