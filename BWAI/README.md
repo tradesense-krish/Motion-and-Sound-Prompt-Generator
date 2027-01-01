@@ -18,3 +18,7 @@ BW-T10 (2026-12-15): `skills/bwai/references/BWAI-Spicy/BW-T10.md` records parti
 ## Release note — 1.4.3 (2026-12-25)
 
 Added `skills/bwai/references/PROMPT-ENHANCE-GUIDANCE.md` with BWAI support's shared Spicy / Spicy 2 explanation of Prompt Enhance, its inputs, motion-writing rules, approximate timing/count limits, and the pre-generation text audit. It also records how this affects our reusable-movement study and distinguishes Prompt Lists from a verified motion library. The guidance is classified as support-reported, not a generation experiment; the Spicy and Spicy 2 experiment logs remain separate. Both the Motion Prompt Director and Prompt Builder now route through this reference.
+
+## Release note — 1.4.4 (2026-12-31)
+
+Added `skills/bwai/references/BWAI-Spicy/BW-T11-T22-2026-12-31.md`, a consolidated file of twelve supplementary Spicy records from owner-supplied frames and contact sheets. All twelve are metadata-unverified; no `ffprobe` output was supplied for any clip. Director 1.3.1 → 1.3.2 adds rules for displacement assignment, partner-switch spacing, beat budgeting, cast counting, persistence of actors who leave the primary action, and naming the axis of any requested camera move. Builder untouched at 1.1.3; Spicy 2 log unchanged. Two evidence pairs remain open: BW-T13 has no base prompt, BW-T14 and BW-T15 have no enhanced text. The file is consolidated for convenience and should be split per experiment when convenient.
