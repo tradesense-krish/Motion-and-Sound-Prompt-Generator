@@ -24,6 +24,8 @@ Maintain exact facial identity, hairstyle, body build, clothing and relative hei
 
 Observed: 0–1 s woman turns and begins approach; 1–2 s approaches, white shirt lowers; 2–3 s group forms, kneeling and reaching; 3–4 s arm adjustments and inward lean; 4–4.5 s sampled close portrait hold. Composite division disappears as scene merges. White-shirt man lowers from standing, not rises. Output landscape. Hidden hand contact and precise height, identity fidelity and individual sound effects not verified. Indoor room tone mismatched the garden setting in the instruction, not necessarily rendered audio.
 
+Re-read with a contact sheet on 2026-12-31 (BW-L08): turn 0.209, walk 0.627–1.601, arrival 1.741, white-shirt man lowers 2.158–2.576, arms settle 2.994–3.551, lean-in 3.133, held 4.386–4.943. No zoom-out delivered.
+
 ## BW-02 source prompt (as provided)
 Create an ultra-realistic, high-definition, 5-second continuous video using the uploaded composite reference image with dimensions of 1900 × 1448 pixels.
 
@@ -119,6 +121,7 @@ Observed: 0–0.4 s turns; 0.4–0.8 s approaches and white shirt steps forward;
 | BW-L05 | First seam disappears; second residual seam visible | Specify common background, consider unified input, inspect transition and endpoint. Cause not isolated. |
 | BW-L06 | Style and duration changed together | Do not rank prompt styles or Spicy vs Spicy 2; controlled one-variable tests needed. |
 | BW-L07 | Owner preference established in prior chat | One continuous English prompt; actor anchors, anatomical motion, brisk controlled pace, scene locks and no additional actions. Not an experimentally isolated optimization. |
+| BW-L08 | Re-read of BW-01 with a contact sheet, 2026-12-31, one observation, no new clip. Turn 0.209, walk 0.627–1.601, arrival 1.741, white-shirt man lowers 2.158–2.576, arms settle 2.994–3.551, lean-in 3.133, held 4.386–4.943. Landscape output despite portrait wording; no zoom-out delivered; indoor room tone for a garden. Confirms L03 and L04 with timings. | Two camera instructions in one prompt lost both. Verify dimensions and audio setting against the scene. |
 
 ## New lesson format
 ID/date, model/revision if known, prompt and settings, source identifier, actual output metadata, observed result and count, confirmed/suspected cause, smallest remedy, preventive check, and remaining uncertainty. Keep media private unless explicitly authorized.
